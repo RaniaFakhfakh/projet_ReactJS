@@ -1,0 +1,56 @@
+/* Home.css - Styles spécifiques à la page d'accueil */
+
+/* Section principale avec image de fond */
+.hero-section {
+  background-image: url('https://feerie.tn/media/catalog/product/cache/c902a739dbbe042e88c12dc58ccea392/i/d/idole-aura_1_.jpg');
+  background-size: cover; /* L'image couvre toute la hauteur de l'écran */
+  background-position: center center; /* L'image est centrée sans zoom */
+  background-repeat: no-repeat;
+  height: 100vh; /* L'image couvre toute la hauteur de l'écran */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centrer le contenu verticalement */
+  align-items: center; /* Centrer horizontalement */
+  color: white;
+  position: relative;
+  margin-top: 0;
+}
+
+/* Titre de la section principale (nom de la parfumerie) */
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Bouton "Voir les articles" dans la section principale */
+.hero-btn {
+  padding: 12px 25px;
+  border-radius: 20px;
+  background-color: #ffffff80;
+  color: #d5006d;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px solid #d5006d;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-btn:hover {
+  background-color: #d5006d;
+  color: white;
+  border: 2px solid white;
+}
+
+/* Footer */
+.footer {
+  background-color: transparent;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
